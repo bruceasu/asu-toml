@@ -1,0 +1,43 @@
+# TOML Example
+
+# This is a TOML 1.0.0 compliant example file.
+# It showcases all the major features supported by asu-toml.
+
+title = "TOML Example"
+
+[owner]
+name = "John Doe"
+dob = 1979-05-27T07:32:00-08:00 # Offset Date-Time
+
+[database]
+enabled = true
+ports = [ 8000, 8001, 8002 ]
+data = [ ["delta", "phi"], [3.14] ] # Nested arrays
+temp_targets = { cpu = 79.5, case = 72.0 } # Inline table
+
+[database.connection]
+server = "192.168.1.1"
+max_retries = 3
+timeout = 5000
+
+# Hex, Octal, Binary numbers
+hex = 0xDEADBEEF
+oct = 0o755
+bin = 0b1101
+
+# Multi-line strings
+description = """
+This is a multi-line string.
+It can span multiple lines and
+preserve indentation.
+"""
+
+# Array of Tables
+[[products]]
+name = "Hammer"
+sku = 738594937
+
+[[products]]
+name = "Nail"
+sku = 284758393
+color = "gray"
